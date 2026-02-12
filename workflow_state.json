@@ -1,0 +1,36 @@
+{
+  "marketing_coordinator_id": "698e4bca765cd69921ad090e",
+  "content_writer_id": "698e4ba584da721176aebe58",
+  "seo_analyst_id": "698e4bb0be881a7721b6dd16",
+  "graphics_generator_id": "698e4bbbc494fb61b1337785",
+  "workflow_type": "manager_subagent",
+  "manager_agent": {
+    "id": "698e4bca765cd69921ad090e",
+    "name": "Marketing Coordinator",
+    "type": "manager"
+  },
+  "sub_agents": [
+    {
+      "id": "698e4ba584da721176aebe58",
+      "name": "Content Writer Agent",
+      "type": "sub_agent",
+      "specialization": "content_creation"
+    },
+    {
+      "id": "698e4bb0be881a7721b6dd16",
+      "name": "SEO Analyst Agent",
+      "type": "sub_agent",
+      "specialization": "seo_analysis"
+    },
+    {
+      "id": "698e4bbbc494fb61b1337785",
+      "name": "Graphics Generator Agent",
+      "type": "sub_agent",
+      "specialization": "graphics_generation",
+      "capabilities": {
+        "image_output": true,
+        "file_output": true
+      }
+    }
+  ]
+}

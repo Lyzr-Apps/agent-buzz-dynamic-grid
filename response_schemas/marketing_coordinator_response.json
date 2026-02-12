@@ -1,0 +1,24 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "698e4bca765cd69921ad090e",
+  "description": "Orchestrates content, SEO, and graphics sub-agents, routes campaign briefs to appropriate specialists, and aggregates final marketing deliverables",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "result": {}
+  },
+  "example_response": {
+    "status": "sample string",
+    "result": {}
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
